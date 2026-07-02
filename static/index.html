@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeepFit Recruiter — Minimalist Intelligence</title>
+  <link rel="stylesheet" href="/static/css/minimal.css" />
+</head>
+<body>
+
+  <!-- ── Top Navbar ── -->
+  <header class="navbar">
+    <div class="brand">
+      <div class="brand-icon">D</div>
+      DeepFit Recruiter
+    </div>
+    <div class="top-stats">
+      <div>Pool <span class="top-stat-val" id="stat-total">—</span></div>
+      <div>Filtered <span class="top-stat-val" id="stat-hp">—</span></div>
+      <div>Time <span class="top-stat-val" id="stat-time">—</span></div>
+    </div>
+    <button class="btn-secondary" style="width: auto; padding: 6px 16px;" id="btn-export" disabled onclick="exportCSV()">Export CSV</button>
+  </header>
+
+  <!-- ── App Layout ── -->
+  <div class="app-container">
+    
+    <!-- ── Config Panel (Left) ── -->
+    <aside class="config-panel">
+      
+      <div>
+        <div class="section-title">Job Description</div>
+        <div class="jd-wrapper">
+          <textarea id="jd-input" class="jd-textarea" placeholder="Paste Job Description..." spellcheck="false"></textarea>
+          <button class="btn-enhance" id="btn-enhance-jd" onclick="enhanceJD()">✨ Enhance</button>
+        </div>
+      </div>
+
+      <div>
+        <div class="section-title">Dataset Size</div>
+        <div class="toggle-group">
+          <button class="toggle-btn active" id="btn-sample" onclick="setDataset('sample')">Sample (50)</button>
+          <button class="toggle-btn" id="btn-full" onclick="setDataset('full')">Full (100K)</button>
+        </div>
+      </div>
+
+      <div>
+        <div class="section-title">Signal Weights</div>
+        <div class="weight-row">
+          <span class="weight-label">Semantic</span>
+          <input type="range" class="weight-slider" id="w-semantic" min="0" max="1" step="0.05" value="0.5" />
+          <span class="weight-val" id="wv-semantic">0.5</span>
+        </div>
+        <div class="weight-row">
+          <span class="weight-label">Structural</span>
+          <input type="range" class="weight-slider" id="w-struct" min="0" max="1" step="0.05" value="0.35" />
+          <span class="weight-val" id="wv-struct">0.35</span>
+        </div>
+        <div class="weight-row">
+          <span class="weight-label">Behavioral</span>
+          <input type="range" class="weight-slider" id="w-behav" min="0" max="1" step="0.05" value="0.15" />
+          <span class="weight-val" id="wv-behav">0.15</span>
+        </div>
+      </div>
+
+      <button class="btn-primary" id="btn-rank" onclick="runRanking()">Rank Candidates</button>
+      
+    </aside>
+
+    <!-- ── Data Panel (Right) ── -->
+    <main class="data-panel">
+      
+      <!-- Hero State -->
+      <div id="hero-view" class="hero-view">
+        <div class="scene-3d">
+          <div class="cube-wrapper">
+            <div class="cube-face front">AI</div>
+            <div class="cube-face back">ML</div>
+            <div class="cube-face right">DB</div>
+            <div class="cube-face left">UI</div>
+            <div class="cube-face top">API</div>
+            <div class="cube-face bottom">⚡</div>
+          </div>
+        </div>
+        <h1 class="hero-title">Minimalist Intelligence</h1>
+        <p class="hero-subtitle">Configure your ideal candidate profile on the left and experience the ultra-fast, context-aware semantic matching engine.</p>
+      </div>
+
+      <!-- Results State -->
+      <div id="results-view" class="results-view">
+        <div class="results-header">
+          <div>
+            <h2 class="results-title">Candidate Shortlist</h2>
+            <div class="results-meta" id="results-meta"></div>
+          </div>
+        </div>
+
+        <div class="tabs">
+          <div class="tab active" data-target="tab-shortlist" onclick="switchTab(this)">Shortlist</div>
+          <div class="tab" data-target="tab-insights" onclick="switchTab(this)">Insights</div>
+        </div>
+
+        <div id="tab-shortlist" class="tab-content active">
+          <div class="cards-grid" id="shortlist-grid"></div>
+        </div>
+
+        <div id="tab-insights" class="tab-content">
+          <div id="insights-container" style="color: var(--text-secondary); font-size: 0.9rem;">
+            <!-- Insights will be injected here via template -->
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ── TEMPLATES ── -->
+  <template id="candidate-card-template">
+    <div class="candidate-card">
+      <div class="card-header">
+        <div>
+          <div class="card-title"></div>
+          <div class="card-subtitle"></div>
+        </div>
+        <div class="card-score"></div>
+      </div>
+      <div class="card-meta">
+        <span class="meta-location"></span>
+        <span class="meta-notice"></span>
+      </div>
+      <div class="skill-tags"></div>
+      <div class="card-reasoning"></div>
+    </div>
+  </template>
+
+  <!-- Modals & Toasts -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
+    <div class="modal" id="modal-content" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h2 id="modal-title"></h2>
+        <button style="background:none;border:none;color:var(--text-secondary);cursor:pointer;font-size:1.5rem;" onclick="closeModal()">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toast-container"></div>
+  <canvas id="confetti-canvas"></canvas>
+
+  <script src="/static/js/minimal.js"></script>
+</body>
+</html>

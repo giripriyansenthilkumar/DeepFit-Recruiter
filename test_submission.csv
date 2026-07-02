@@ -1,0 +1,51 @@
+candidate_id,rank,score,reasoning
+CAND_0000031,1,0.8291,"Recommendation Systems Engineer with 6.0y experience at Swiggy, demonstrating MLflow, FAISS, Pinecone, Angular; recently active and likely available."
+CAND_0000043,2,0.3449,Cloud Engineer at Swiggy; profile is primarily non-technical/non-AI; long notice period (120 days) is a logistical barrier.
+CAND_0000015,3,0.3358,Software Engineer at Razorpay; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000032,4,0.311,.NET Developer at Cognizant; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements; long notice period (150 days) is a logistical barr...
+CAND_0000027,5,0.3054,DevOps Engineer at Infosys; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000021,6,0.2954,Project Manager at Wipro; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000011,7,0.2806,QA Engineer at Pied Piper; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000038,8,0.2805,Java Developer at Swiggy; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000014,9,0.2751,Frontend Engineer at Zomato; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000035,10,0.2632,Full Stack Developer at Globex Inc; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000048,11,0.2585,Mobile Developer at CRED; skills don't align with NLP/retrieval/ML requirements; long notice period (120 days) is a logistical barrier.
+CAND_0000026,12,0.2517,Graphic Designer at Initech; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000001,13,0.2512,Backend Engineer at Mindtree; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000024,14,0.2324,HR Manager at TCS; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000007,15,0.2294,Civil Engineer at Wipro; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000044,16,0.2293,Frontend Engineer at Tech Mahindra; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000025,17,0.2258,Frontend Engineer at Tech Mahindra; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements; long notice period (120 days) is a logistic...
+CAND_0000042,18,0.2242,HR Manager at Wayne Enterprises; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000019,19,0.2227,Project Manager at Wayne Enterprises; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000016,20,0.2211,Accountant at Infosys; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000018,21,0.2141,Frontend Engineer at Acme Corp; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements; long notice period (120 days) is a logistical b...
+CAND_0000046,22,0.2126,Mechanical Engineer at Hooli; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000020,23,0.2108,Mechanical Engineer at Wipro; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000033,24,0.2103,Graphic Designer at Wipro; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000029,25,0.2015,Business Analyst at Wipro; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000045,26,0.2008,Project Manager at Initech; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000005,27,0.1881,Accountant at Stark Industries; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000030,28,0.187,Marketing Manager at Dunder Mifflin; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000006,29,0.1859,Business Analyst at Wayne Enterprises; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements; long notice period (150 days) is a logis...
+CAND_0000036,30,0.1764,Project Manager at Initech; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000041,31,0.169,Operations Manager at Hooli; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000002,32,0.1675,Operations Manager at Wipro; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000050,33,0.1643,Business Analyst at Infosys; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000010,34,0.1562,Data Engineer at Ola; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements; long notice period (120 days) is a logistical barrier.
+CAND_0000034,35,0.153,Business Analyst at Wipro; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000039,36,0.1458,Marketing Manager at Acme Corp; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000004,37,0.1381,Marketing Manager at Dunder Mifflin; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements; long notice period (120 days) is a logisti...
+CAND_0000047,38,0.1363,Project Manager at TCS; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000008,39,0.1342,Operations Manager at Wipro; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000017,40,0.1322,Accountant at Wipro; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000023,41,0.1282,Software Engineer at Acme Corp; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000028,42,0.1189,Operations Manager at Wipro; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000022,43,0.0956,Mechanical Engineer at Hooli; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements; long notice period (150 days) is a logistical bar...
+CAND_0000049,44,0.095,Mechanical Engineer at Wayne Enterprises; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements; long notice period (120 days) is a lo...
+CAND_0000040,45,0.0868,Customer Support at Globex Inc; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000012,46,0.0853,Operations Manager at Stark Industries; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000037,47,0.0811,Business Analyst at Stark Industries; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000009,48,0.0731,Mechanical Engineer at Dunder Mifflin; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements; long notice period (150 days) is a logis...
+CAND_0000013,49,0.0706,Civil Engineer at Globex Inc; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements.
+CAND_0000003,50,0.0625,Customer Support at TCS; profile is primarily non-technical/non-AI; skills don't align with NLP/retrieval/ML requirements; long notice period (150 days) is a logistical barrier.
