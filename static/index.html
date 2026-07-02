@@ -19,7 +19,9 @@
       <div>Filtered <span class="top-stat-val" id="stat-hp">—</span></div>
       <div>Time <span class="top-stat-val" id="stat-time">—</span></div>
     </div>
-    <button class="btn-secondary" style="width: auto; padding: 6px 16px;" id="btn-export" disabled onclick="exportCSV()">Export CSV</button>
+    <div style="display: flex; gap: 12px;">
+      <button class="btn-export" id="btn-export" disabled onclick="exportCSV()">Export CSV</button>
+    </div>
   </header>
 
   <!-- ── App Layout ── -->
